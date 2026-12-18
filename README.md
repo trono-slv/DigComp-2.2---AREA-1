@@ -1,32 +1,21 @@
-https://trono-slv.github.io/DigComp-2.2---AREA-1/
+# DigComp 2.2 — Area 1 · Alfabetizzazione su informazioni e dati
 
-# Quiz Application - DigComp 2.2 Area 1
+Teoria a schede e test di autovalutazione a cura del **Dott. Salvatore Trono**.
 
-This is a static web application implementing the DigComp 2.2 Area 1 digital competence framework. It includes an interactive quiz with 180 questions across 3 chapters and difficulty levels, plus a theory section.
+- **Test** (`index.html`): 30 domande estratte a caso da un paniere di 144 (10 base, 10 intermedie, 10 avanzate), 30 minuti, soglia 60%. Si può scegliere tutta l'area o una sola competenza: 1.1 Navigare, ricercare e filtrare · 1.2 Valutare dati e informazioni · 1.3 Gestire dati e contenuti. Alla fine: risultato per livello e riepilogo con spiegazioni.
+- **Teoria** (`teoria.html`): 23 schede nelle tre competenze.
 
-## Features
+Questa repository riunisce anche la vecchia «digicomp-area-1».
 
-- 180 quiz questions with timer (30 minutes)
-- Chapter-based question distribution
-- Difficulty levels (Easy, Medium, Hard)
-- Dark mode theme with Tailwind CSS
-- Responsive design
+Pagine online: https://trono-slv.github.io/DigComp-2.2---AREA-1/
 
-## How to Use
 
-1. Open `index.html` in a browser
-2. Select a chapter and difficulty
-3. Answer questions within the time limit
-4. View results and restart
+---
 
-## Files
+## ⚖️ Diritti d'autore — Riproduzione vietata
 
-- `index.html` - Main application entry point
-- `script.js` - Quiz logic and state management
-- `style.css` - Styling and theming
-- `teoria.html` - Theory section
-- `teoria.js` - Theory navigation
+© Dott. Salvatore Trono — Tutti i diritti riservati.
 
-## Deployment
-
-This static site can be deployed to GitHub Pages by pushing to a repository and enabling GitHub Pages from the root branch.
+Questo materiale (domande, risposte, spiegazioni, testi, grafica e codice) è un'opera dell'ingegno tutelata dalla **Legge 22 aprile 1941, n. 633** sul diritto d'autore.
+È **vietato** utilizzarlo, riprodurlo anche in parte, copiarlo, distribuirlo, diffonderlo o pubblicarlo con qualsiasi mezzo **senza l'espressa autorizzazione scritta dell'autore**.
+La visibilità pubblica di questa repository non costituisce licenza d'uso. Le violazioni sono perseguibili ai sensi degli artt. 171 e seguenti della L. 633/1941.
