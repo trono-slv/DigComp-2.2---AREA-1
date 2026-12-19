@@ -2,7 +2,7 @@
 
 Teoria a schede e test di autovalutazione a cura del **Dott. Salvatore Trono**.
 
-- **Test** (`index.html`): 30 domande estratte a caso da un paniere di 144 (10 base, 10 intermedie, 10 avanzate), 30 minuti, soglia 60%. Si può scegliere tutta l'area o una sola competenza: 1.1 Navigare, ricercare e filtrare · 1.2 Valutare dati e informazioni · 1.3 Gestire dati e contenuti. Alla fine: risultato per livello e riepilogo con spiegazioni.
+- **Test** (`index.html`): 30 domande estratte a caso da un paniere di 226 (10 base, 10 intermedie, 10 avanzate), 30 minuti, soglia 60%. Si può scegliere tutta l'area o una sola competenza: 1.1 Navigare, ricercare e filtrare · 1.2 Valutare dati e informazioni · 1.3 Gestire dati e contenuti. Alla fine: risultato per livello e riepilogo con spiegazioni.
 - **Teoria** (`teoria.html`): 23 schede nelle tre competenze.
 
 Questa repository riunisce anche la vecchia «digicomp-area-1».
